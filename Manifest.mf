@@ -1,0 +1,7 @@
+MIDlet-Name: JavaUno
+MIDlet-Version: 1.0.0
+MIDlet-Vendor: KittenAmogus
+MIDlet-1: JavaUno, , com.kittenamogus.javauno.JavaUno
+MicroEdition-Configuration: CLDC-1.1
+MicroEdition-Profiles: MIDP-2.0
+
