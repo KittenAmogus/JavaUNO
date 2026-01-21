@@ -4,6 +4,9 @@ import javax.microedition.midlet.*;
 import javax.microedition.lcdui.*;
 import javax.microedition.lcdui.game.*;
 
+import java.io.*;
+
+import com.kittenamogus.javauno.bluetooth.*;
 import com.kittenamogus.javauno.graphics.*;
 
 
@@ -59,13 +62,22 @@ public class JavaUno extends MIDlet implements CommandListener {
 		// Menu form
 		this.mainMenuForm = new MainMenuForm( this );
 
-		this.display.setCurrent( this.mainMenuForm );
+		// this.display.setCurrent( this.mainMenuForm );
+		this.display.setCurrent( this.gameCanvas );
+		
+		/*
+		try {
+			Bluetooth b = new Bluetooth();
+		}
+		catch (IOException e) {}
+		*/
 	}
 
 	// === STANDART MIDLET FUNCTIONS ===
 
 	public void startApp() {
 		// while (true) {}
+		this.gameCanvas.repaint();
 	}
 
 	public void pauseApp() {
